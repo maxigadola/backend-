@@ -1,0 +1,493 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/lte309",
+    "id": "lte309",
+    "slide": 9,
+    "layoutId": "f0e8b45f-8cea-4c49-a4dc-904e3dd63c89",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "7e859f8c-bd9a-4a1f-acab-9b161c694d78",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "f0e8b45f-8cea-4c49-a4dc-904e3dd63c89",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "7e859f8c-bd9a-4a1f-acab-9b161c694d78",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "7e859f8c-bd9a-4a1f-acab-9b161c694d78",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jqhwbaxs",
+      "id": "1",
+      "bbox": [
+        56,
+        38,
+        600,
+        30
+      ],
+      "geometry": "rect",
+      "text": "EVIDENCIA",
+      "textPreview": "EVIDENCIA",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "fontSize": 16,
+        "typeface": "+mn-lt",
+        "color": "#3D8DFF",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "EVIDENCIA"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "EVIDENCIA",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#3D8DFF",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "EVIDENCIA",
+              "fontSize": 16,
+              "color": "#3D8DFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4rqxkvyd",
+      "id": "2",
+      "bbox": [
+        56,
+        78,
+        1120,
+        86
+      ],
+      "geometry": "rect",
+      "text": "La evaluacion se valida con pruebas de API y base de datos",
+      "textPreview": "La evaluacion se valida con pruebas de API y base de datos",
+      "resolvedFontSize": 42,
+      "resolvedTextStyle": {
+        "fontSize": 42,
+        "typeface": "+mn-lt",
+        "color": "#111111",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "La evaluacion se valida con pruebas de API y base de datos"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "La evaluacion se valida con pruebas de API y base de datos",
+          "resolvedTextStyle": {
+            "fontSize": 42,
+            "color": "#111111",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "La evaluacion se valida con pruebas de API y base de datos",
+              "fontSize": 42,
+              "color": "#111111",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5szyd0fy",
+      "id": "3",
+      "bbox": [
+        56,
+        172,
+        1168,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#B8BCC4",
+      "lineColor": "#B8BCC4",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6d8fm5gj",
+      "id": "4",
+      "bbox": [
+        90,
+        230,
+        1040,
+        56
+      ],
+      "geometry": "rect",
+      "text": "- Postman/Thunder Client: capturas de cada endpoint principal.",
+      "textPreview": "- Postman/Thunder Client: capturas de cada endpoint principal.",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "color": "#111111",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "- Postman/Thunder Client: capturas de cada endpoint principal."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "- Postman/Thunder Client: capturas de cada endpoint principal.",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#111111"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "- Postman/Thunder Client: capturas de cada endpoint principal.",
+              "fontSize": 22,
+              "color": "#111111"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rehgfax4",
+      "id": "5",
+      "bbox": [
+        90,
+        286,
+        1040,
+        56
+      ],
+      "geometry": "rect",
+      "text": "- MongoDB Compass: base ecommerce con products y carts.",
+      "textPreview": "- MongoDB Compass: base ecommerce con products y carts.",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "color": "#111111",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "- MongoDB Compass: base ecommerce con products y carts."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "- MongoDB Compass: base ecommerce con products y carts.",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#111111"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "- MongoDB Compass: base ecommerce con products y carts.",
+              "fontSize": 22,
+              "color": "#111111"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/sfqxofyp",
+      "id": "6",
+      "bbox": [
+        90,
+        342,
+        1040,
+        56
+      ],
+      "geometry": "rect",
+      "text": "- Terminal: npm start mostrando http://localhost:8080.",
+      "textPreview": "- Terminal: npm start mostrando http://localhost:8080.",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "color": "#111111",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "- Terminal: npm start mostrando http://localhost:8080."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "- Terminal: npm start mostrando http://localhost:8080.",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#111111"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "- Terminal: npm start mostrando http://localhost:8080.",
+              "fontSize": 22,
+              "color": "#111111"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tgzyhkfa",
+      "id": "7",
+      "bbox": [
+        90,
+        398,
+        1040,
+        56
+      ],
+      "geometry": "rect",
+      "text": "- Video o GIF: flujo completo producto -> carrito -> vista -> tiempo real.",
+      "textPreview": "- Video o GIF: flujo completo producto -> carrito -> vista -> tiempo real.",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "color": "#111111",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "- Video o GIF: flujo completo producto -> carrito -> vista -> tiempo real."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "- Video o GIF: flujo completo producto -> carrito -> vista -> tiempo real.",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#111111"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "- Video o GIF: flujo completo producto -> carrito -> vista -> tiempo real.",
+              "fontSize": 22,
+              "color": "#111111"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mh4falgf",
+      "id": "8",
+      "bbox": [
+        1010,
+        668,
+        214,
+        24
+      ],
+      "geometry": "rect",
+      "text": "Ecommerce Backend Final | 9",
+      "textPreview": "Ecommerce Backend Final | 9",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "+mn-lt",
+        "color": "#666666",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Ecommerce Backend Final | 9"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Ecommerce Backend Final | 9",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "color": "#666666"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Ecommerce Backend Final | 9",
+              "fontSize": 14,
+              "color": "#666666"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

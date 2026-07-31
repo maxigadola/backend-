@@ -1,0 +1,50 @@
+<section class="toolbar">
+  <div>
+    <h1>Productos</h1>
+    <p>Pagina {{page}} de {{totalPages}}</p>
+  </div>
+  <form class="filters" action="/products" method="GET">
+    <input type="number" name="limit" min="1" value="{{limit}}" aria-label="Limite">
+    <input type="text" name="query" value="{{query}}" placeholder="Categoria o disponibilidad">
+    <select name="sort" aria-label="Orden por precio">
+      <option value="">Sin orden</option>
+      <option value="asc">Precio ascendente</option>
+      <option value="desc">Precio descendente</option>
+    </select>
+    <button type="submit">Filtrar</button>
+  </form>
+</section>
+
+<section class="product-grid" id="products-list">
+  {{#each products}}
+    <article class="product-card">
+      <div class="product-image">
+        {{#if thumbnails.[0]}}
+          <img src="{{thumbnails.[0]}}" alt="{{title}}">
+        {{else}}
+          <span>Sin imagen</span>
+        {{/if}}
+      </div>
+      <div class="product-body">
+        <h2>{{title}}</h2>
+        <p>{{description}}</p>
+        <div class="meta">
+          <span>{{category}}</span>
+          <strong>${{price}}</strong>
+        </div>
+        <a class="button" href="/products/{{_id}}">Ver detalle</a>
+      </div>
+    </article>
+  {{else}}
+    <p>No hay productos para mostrar.</p>
+  {{/each}}
+</section>
+
+<nav class="pagination">
+  {{#if hasPrevPage}}
+    <a href="/products?page={{prevPage}}&limit={{limit}}&query={{query}}&sort={{sort}}">Anterior</a>
+  {{/if}}
+  {{#if hasNextPage}}
+    <a href="/products?page={{nextPage}}&limit={{limit}}&query={{query}}&sort={{sort}}">Siguiente</a>
+  {{/if}}
+</nav>

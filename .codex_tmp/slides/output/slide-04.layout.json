@@ -1,0 +1,744 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/mvexrg",
+    "id": "mvexrg",
+    "slide": 4,
+    "layoutId": "f0e8b45f-8cea-4c49-a4dc-904e3dd63c89",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "7e859f8c-bd9a-4a1f-acab-9b161c694d78",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "f0e8b45f-8cea-4c49-a4dc-904e3dd63c89",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "7e859f8c-bd9a-4a1f-acab-9b161c694d78",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "7e859f8c-bd9a-4a1f-acab-9b161c694d78",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5wn6x0jm",
+      "id": "1",
+      "bbox": [
+        56,
+        38,
+        600,
+        30
+      ],
+      "geometry": "rect",
+      "text": "PERSISTENCIA",
+      "textPreview": "PERSISTENCIA",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "fontSize": 16,
+        "typeface": "+mn-lt",
+        "color": "#3D8DFF",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "PERSISTENCIA"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "PERSISTENCIA",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#3D8DFF",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "PERSISTENCIA",
+              "fontSize": 16,
+              "color": "#3D8DFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/itwnm50v",
+      "id": "2",
+      "bbox": [
+        56,
+        78,
+        1120,
+        86
+      ],
+      "geometry": "rect",
+      "text": "Los modelos Mongoose representan products y carts",
+      "textPreview": "Los modelos Mongoose representan products y carts",
+      "resolvedFontSize": 42,
+      "resolvedTextStyle": {
+        "fontSize": 42,
+        "typeface": "+mn-lt",
+        "color": "#111111",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Los modelos Mongoose representan products y carts"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Los modelos Mongoose representan products y carts",
+          "resolvedTextStyle": {
+            "fontSize": 42,
+            "color": "#111111",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Los modelos Mongoose representan products y carts",
+              "fontSize": 42,
+              "color": "#111111",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3u5ovq1g",
+      "id": "3",
+      "bbox": [
+        56,
+        172,
+        1168,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#B8BCC4",
+      "lineColor": "#B8BCC4",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gre5kvip",
+      "id": "4",
+      "bbox": [
+        76,
+        222,
+        520,
+        330
+      ],
+      "geometry": "rect",
+      "fillColor": "#EDEDED",
+      "lineColor": "#D0D4DA",
+      "lineWidth": 1
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hsn6t0ja",
+      "id": "5",
+      "bbox": [
+        98,
+        242,
+        476,
+        290
+      ],
+      "geometry": "rect",
+      "text": "Product\ntitle, description, code,\nprice, status, stock,\ncategory, thumbnails\n\nCart\nproducts: [{\n  product: ObjectId ref Product,\n  quantity: Number\n}]",
+      "textPreview": "Product | title, description, code, | price, status, stock, | category, thumbnails |  | Cart | products: [{ |   product: ObjectId ref Pro...",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "fontSize": 16,
+        "typeface": "+mn-lt",
+        "color": "#111111",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 10,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Product"
+          },
+          {
+            "index": 2,
+            "text": "title, description, code,"
+          },
+          {
+            "index": 3,
+            "text": "price, status, stock,"
+          },
+          {
+            "index": 4,
+            "text": "category, thumbnails"
+          },
+          {
+            "index": 5,
+            "text": ""
+          },
+          {
+            "index": 6,
+            "text": "Cart"
+          },
+          {
+            "index": 7,
+            "text": "products: [{"
+          },
+          {
+            "index": 8,
+            "text": "  product: ObjectId ref Product,"
+          },
+          {
+            "index": 9,
+            "text": "  quantity: Number"
+          },
+          {
+            "index": 10,
+            "text": "}]"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Product",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#111111"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Product",
+              "fontSize": 16,
+              "color": "#111111"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "title, description, code,",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#111111"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "title, description, code,",
+              "fontSize": 16,
+              "color": "#111111"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "price, status, stock,",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#111111"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "price, status, stock,",
+              "fontSize": 16,
+              "color": "#111111"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 4,
+          "text": "category, thumbnails",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#111111"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "category, thumbnails",
+              "fontSize": 16,
+              "color": "#111111"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 6,
+          "text": "Cart",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#111111"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Cart",
+              "fontSize": 16,
+              "color": "#111111"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 7,
+          "text": "products: [{",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#111111"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "products: [{",
+              "fontSize": 16,
+              "color": "#111111"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 8,
+          "text": "  product: ObjectId ref Product,",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#111111"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "  product: ObjectId ref Product,",
+              "fontSize": 16,
+              "color": "#111111"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 9,
+          "text": "  quantity: Number",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#111111"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "  quantity: Number",
+              "fontSize": 16,
+              "color": "#111111"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 10,
+          "text": "}]",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#111111"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "}]",
+              "fontSize": 16,
+              "color": "#111111"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/u5cnil0j",
+      "id": "6",
+      "bbox": [
+        670,
+        238,
+        500,
+        58
+      ],
+      "geometry": "rect",
+      "text": "- Base de datos: ecommerce.",
+      "textPreview": "- Base de datos: ecommerce.",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "color": "#111111",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "- Base de datos: ecommerce."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "- Base de datos: ecommerce.",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#111111"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "- Base de datos: ecommerce.",
+              "fontSize": 22,
+              "color": "#111111"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vqlorq14",
+      "id": "7",
+      "bbox": [
+        670,
+        296,
+        500,
+        58
+      ],
+      "geometry": "rect",
+      "text": "- Colecciones: products y carts.",
+      "textPreview": "- Colecciones: products y carts.",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "color": "#111111",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "- Colecciones: products y carts."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "- Colecciones: products y carts.",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#111111"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "- Colecciones: products y carts.",
+              "fontSize": 22,
+              "color": "#111111"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/83u5gb2t",
+      "id": "8",
+      "bbox": [
+        670,
+        354,
+        500,
+        58
+      ],
+      "geometry": "rect",
+      "text": "- El carrito usa referencias a productos.",
+      "textPreview": "- El carrito usa referencias a productos.",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "color": "#111111",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "- El carrito usa referencias a productos."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "- El carrito usa referencias a productos.",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#111111"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "- El carrito usa referencias a productos.",
+              "fontSize": 22,
+              "color": "#111111"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/t436pgje",
+      "id": "9",
+      "bbox": [
+        670,
+        412,
+        500,
+        58
+      ],
+      "geometry": "rect",
+      "text": "- GET /api/carts/:cid aplica populate para traer el detalle completo.",
+      "textPreview": "- GET /api/carts/:cid aplica populate para traer el detalle completo.",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "color": "#111111",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "- GET /api/carts/:cid aplica populate para traer el"
+          },
+          {
+            "index": 2,
+            "text": "detalle completo."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "- GET /api/carts/:cid aplica populate para traer el detalle completo.",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#111111"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "- GET /api/carts/:cid aplica populate para traer el detalle completo.",
+              "fontSize": 22,
+              "color": "#111111"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/10re9sru",
+      "id": "10",
+      "bbox": [
+        1010,
+        668,
+        214,
+        24
+      ],
+      "geometry": "rect",
+      "text": "Ecommerce Backend Final | 4",
+      "textPreview": "Ecommerce Backend Final | 4",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "+mn-lt",
+        "color": "#666666",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Ecommerce Backend Final | 4"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Ecommerce Backend Final | 4",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "color": "#666666"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Ecommerce Backend Final | 4",
+              "fontSize": 14,
+              "color": "#666666"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

@@ -1,0 +1,26 @@
+<article class="detail">
+  <div class="detail-image">
+    {{#if product.thumbnails.[0]}}
+      <img src="{{product.thumbnails.[0]}}" alt="{{product.title}}">
+    {{else}}
+      <span>Sin imagen</span>
+    {{/if}}
+  </div>
+  <div class="detail-content">
+    <a href="/products">Volver</a>
+    <h1>{{product.title}}</h1>
+    <p>{{product.description}}</p>
+    <dl>
+      <div><dt>Codigo</dt><dd>{{product.code}}</dd></div>
+      <div><dt>Categoria</dt><dd>{{product.category}}</dd></div>
+      <div><dt>Stock</dt><dd>{{product.stock}}</dd></div>
+      <div><dt>Precio</dt><dd>${{product.price}}</dd></div>
+    </dl>
+    <form class="cart-form" data-product-id="{{product._id}}">
+      <input type="text" name="cartId" placeholder="ID del carrito" required>
+      <button type="submit">Agregar al carrito</button>
+    </form>
+    <p class="message" id="cart-message"></p>
+  </div>
+</article>
+<script src="/js/product-detail.js"></script>

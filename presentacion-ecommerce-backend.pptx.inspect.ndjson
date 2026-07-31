@@ -1,0 +1,104 @@
+{"kind":"deck","id":"pr/4xlwll","name":"Deck"}
+{"kind":"layout","layoutId":"7e859f8c-bd9a-4a1f-acab-9b161c694d78","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"f0e8b45f-8cea-4c49-a4dc-904e3dd63c89","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/6xgbwf","slide":1,"title":"Ecommerce Backend Final","textShapes":4}
+{"kind":"textbox","id":"sh/krud8nmt","slide":1,"text":"Ecommerce Backend Final","textPreview":"Ecommerce Backend Final","textChars":23,"textLines":1,"bbox":[56,118,900,90]}
+{"kind":"textbox","id":"sh/j61wfilo","slide":1,"text":"API REST con Express, MongoDB, Mongoose, Handlebars y WebSockets","textPreview":"API REST con Express, MongoDB, Mongoose, Handlebars y WebSockets","textChars":64,"textLines":1,"bbox":[56,230,760,84]}
+{"kind":"shape","id":"sh/y5sv6d43","slide":1,"bbox":[56,410,1120,116]}
+{"kind":"textbox","id":"sh/tw3e5s3q","slide":1,"text":"Objetivo: validar una aplicacion funcional para administrar productos y carritos, con persistencia real y vistas navegables.","textPreview":"Objetivo: validar una aplicacion funcional para administrar productos y carritos, con persistencia real y vistas navegables.","textChars":124,"textLines":1,"bbox":[86,438,1060,58]}
+{"kind":"textbox","id":"sh/8vuxcnm5","slide":1,"text":"Ecommerce Backend Final | 1","textPreview":"Ecommerce Backend Final | 1","textChars":27,"textLines":1,"bbox":[1010,668,214,24]}
+{"kind":"notes","id":"nt/6xgbwf","slide":1,"text":""}
+{"kind":"slide","id":"sl/cgfs4g","slide":2,"title":"DEFINICION","textShapes":7}
+{"kind":"textbox","id":"sh/qhk7mlcj","slide":2,"text":"DEFINICION","textPreview":"DEFINICION","textChars":10,"textLines":1,"bbox":[56,38,600,30]}
+{"kind":"textbox","id":"sh/d4b6xgbu","slide":2,"text":"El proyecto resuelve la base operativa de un ecommerce","textPreview":"El proyecto resuelve la base operativa de un ecommerce","textChars":54,"textLines":1,"bbox":[56,78,1120,86]}
+{"kind":"shape","id":"sh/c32pobup","slide":2,"bbox":[56,172,1168,2]}
+{"kind":"textbox","id":"sh/3e9or6ts","slide":2,"text":"- Problema: centralizar productos, carritos y consultas desde una API consistente.","textPreview":"- Problema: centralizar productos, carritos y consultas desde una API consistente.","textChars":82,"textLines":1,"bbox":[84,228,1040,54]}
+{"kind":"textbox","id":"sh/2d07i1c7","slide":2,"text":"- Publico objetivo: evaluadores, estudiantes y administradores de una tienda basica.","textPreview":"- Publico objetivo: evaluadores, estudiantes y administradores de una tienda basica.","textChars":84,"textLines":1,"bbox":[84,282,1040,54]}
+{"kind":"textbox","id":"sh/pgr6tgby","slide":2,"text":"- Funciones: CRUD de productos, carritos, paginacion, filtros, ordenamiento y vistas.","textPreview":"- Funciones: CRUD de productos, carritos, paginacion, filtros, ordenamiento y vistas.","textChars":85,"textLines":1,"bbox":[84,336,1040,54]}
+{"kind":"textbox","id":"sh/ofipkbud","slide":2,"text":"- Resultado: servidor modular ejecutandose en el puerto 8080.","textPreview":"- Resultado: servidor modular ejecutandose en el puerto 8080.","textChars":61,"textLines":1,"bbox":[84,390,1040,54]}
+{"kind":"textbox","id":"sh/fa9onmtw","slide":2,"text":"Ecommerce Backend Final | 2","textPreview":"Ecommerce Backend Final | 2","textChars":27,"textLines":1,"bbox":[1010,668,214,24]}
+{"kind":"notes","id":"nt/cgfs4g","slide":2,"text":""}
+{"kind":"slide","id":"sl/q59ol3","slide":3,"title":"ESTRUCTURA","textShapes":8}
+{"kind":"textbox","id":"sh/jil8vmxg","slide":3,"text":"ESTRUCTURA","textPreview":"ESTRUCTURA","textChars":10,"textLines":1,"bbox":[56,38,600,30]}
+{"kind":"textbox","id":"sh/kjupory1","slide":3,"text":"La arquitectura separa rutas, logica, persistencia y vistas","textPreview":"La arquitectura separa rutas, logica, persistencia y vistas","textChars":59,"textLines":1,"bbox":[56,78,1120,86]}
+{"kind":"shape","id":"sh/5k3qxcfm","slide":3,"bbox":[56,172,1168,2]}
+{"kind":"shape","id":"sh/ats7ixgz","slide":3,"bbox":[76,218,380,390]}
+{"kind":"textbox","id":"sh/vu1or2x4","slide":3,"text":"src/\n  app.js\n  config/db.config.js\n  controllers/\n  dao/\n    mongo/\n    filesystem/\n  middlewares/\n  models/\n  routes/\n  views/\n  public/","textPreview":"src/ |   app.js |   config/db.config.js |   controllers/ |   dao/ |     mongo/ |     filesystem/ |   middlewares/ |   models/ |   routes/...","textChars":138,"textLines":12,"bbox":[98,238,336,350]}
+{"kind":"textbox","id":"sh/wvapk7yp","slide":3,"text":"- Express Router organiza /api/products, /api/carts y vistas.","textPreview":"- Express Router organiza /api/products, /api/carts y vistas.","textChars":61,"textLines":1,"bbox":[530,238,610,58]}
+{"kind":"textbox","id":"sh/xgj6tcfa","slide":3,"text":"- Controllers concentran el manejo async/await y respuestas JSON.","textPreview":"- Controllers concentran el manejo async/await y respuestas JSON.","textChars":65,"textLines":1,"bbox":[530,296,610,58]}
+{"kind":"textbox","id":"sh/upw7u1g3","slide":3,"text":"- DAOs encapsulan MongoDB y preservan FileSystem.","textPreview":"- DAOs encapsulan MongoDB y preservan FileSystem.","textChars":49,"textLines":1,"bbox":[530,354,610,58]}
+{"kind":"textbox","id":"sh/fq5836xo","slide":3,"text":"- Middlewares validan ObjectId y centralizan errores.","textPreview":"- Middlewares validan ObjectId y centralizan errores.","textChars":53,"textLines":1,"bbox":[530,412,610,58]}
+{"kind":"textbox","id":"sh/rmdsby5w","slide":3,"text":"Ecommerce Backend Final | 3","textPreview":"Ecommerce Backend Final | 3","textChars":27,"textLines":1,"bbox":[1010,668,214,24]}
+{"kind":"notes","id":"nt/q59ol3","slide":3,"text":""}
+{"kind":"slide","id":"sl/mvexrg","slide":4,"title":"PERSISTENCIA","textShapes":8}
+{"kind":"textbox","id":"sh/5wn6x0jm","slide":4,"text":"PERSISTENCIA","textPreview":"PERSISTENCIA","textChars":12,"textLines":1,"bbox":[56,38,600,30]}
+{"kind":"textbox","id":"sh/itwnm50v","slide":4,"text":"Los modelos Mongoose representan products y carts","textPreview":"Los modelos Mongoose representan products y carts","textChars":49,"textLines":1,"bbox":[56,78,1120,86]}
+{"kind":"shape","id":"sh/3u5ovq1g","slide":4,"bbox":[56,172,1168,2]}
+{"kind":"shape","id":"sh/gre5kvip","slide":4,"bbox":[76,222,520,330]}
+{"kind":"textbox","id":"sh/hsn6t0ja","slide":4,"text":"Product\ntitle, description, code,\nprice, status, stock,\ncategory, thumbnails\n\nCart\nproducts: [{\n  product: ObjectId ref Product,\n  quantity: Number\n}]","textPreview":"Product | title, description, code, | price, status, stock, | category, thumbnails |  | Cart | products: [{ |   product: ObjectId ref Pro...","textChars":150,"textLines":10,"bbox":[98,242,476,290]}
+{"kind":"textbox","id":"sh/u5cnil0j","slide":4,"text":"- Base de datos: ecommerce.","textPreview":"- Base de datos: ecommerce.","textChars":27,"textLines":1,"bbox":[670,238,500,58]}
+{"kind":"textbox","id":"sh/vqlorq14","slide":4,"text":"- Colecciones: products y carts.","textPreview":"- Colecciones: products y carts.","textChars":32,"textLines":1,"bbox":[670,296,500,58]}
+{"kind":"textbox","id":"sh/83u5gb2t","slide":4,"text":"- El carrito usa referencias a productos.","textPreview":"- El carrito usa referencias a productos.","textChars":41,"textLines":1,"bbox":[670,354,500,58]}
+{"kind":"textbox","id":"sh/t436pgje","slide":4,"text":"- GET /api/carts/:cid aplica populate para traer el detalle completo.","textPreview":"- GET /api/carts/:cid aplica populate para traer el detalle completo.","textChars":69,"textLines":1,"bbox":[670,412,500,58]}
+{"kind":"textbox","id":"sh/10re9sru","slide":4,"text":"Ecommerce Backend Final | 4","textPreview":"Ecommerce Backend Final | 4","textChars":27,"textLines":1,"bbox":[1010,668,214,24]}
+{"kind":"notes","id":"nt/mvexrg","slide":4,"text":""}
+{"kind":"slide","id":"sl/lk4t8s","slide":5,"title":"ENDPOINTS","textShapes":5}
+{"kind":"textbox","id":"sh/ql0baxs3","slide":5,"text":"ENDPOINTS","textPreview":"ENDPOINTS","textChars":9,"textLines":1,"bbox":[56,38,600,30]}
+{"kind":"textbox","id":"sh/dorulsru","slide":5,"text":"Productos incluye CRUD, paginacion, filtros y orden por precio","textPreview":"Productos incluye CRUD, paginacion, filtros y orden por precio","textChars":62,"textLines":1,"bbox":[56,78,1120,86]}
+{"kind":"shape","id":"sh/cnitc7q9","slide":5,"bbox":[56,172,1168,2]}
+{"kind":"shape","id":"sh/3ipcfi9s","slide":5,"bbox":[76,220,510,360]}
+{"kind":"textbox","id":"sh/2hgb6ds7","slide":5,"text":"GET    /api/products\nGET    /api/products/:pid\nPOST   /api/products\nPUT    /api/products/:pid\nDELETE /api/products/:pid\n\nQuery params:\nlimit=10&page=1\nquery=categoria|disponible\nsort=asc|desc","textPreview":"GET    /api/products | GET    /api/products/:pid | POST   /api/products | PUT    /api/products/:pid | DELETE /api/products/:pid |  | Quer...","textChars":191,"textLines":10,"bbox":[98,240,466,320]}
+{"kind":"textbox","id":"sh/pk7uhsri","slide":5,"text":"Respuesta paginada:\nstatus, payload, totalPages,\nprevPage, nextPage, page,\nhasPrevPage, hasNextPage,\nprevLink, nextLink","textPreview":"Respuesta paginada: | status, payload, totalPages, | prevPage, nextPage, page, | hasPrevPage, hasNextPage, | prevLink, nextLink","textChars":119,"textLines":5,"bbox":[675,250,470,210]}
+{"kind":"textbox","id":"sh/4jyt8nad","slide":5,"text":"Ecommerce Backend Final | 5","textPreview":"Ecommerce Backend Final | 5","textChars":27,"textLines":1,"bbox":[1010,668,214,24]}
+{"kind":"notes","id":"nt/lk4t8s","slide":5,"text":""}
+{"kind":"slide","id":"sl/oz5t9q","slide":6,"title":"ENDPOINTS","textShapes":8}
+{"kind":"textbox","id":"sh/4j6tcf2x","slide":6,"text":"ENDPOINTS","textPreview":"ENDPOINTS","textChars":9,"textLines":1,"bbox":[56,38,600,30]}
+{"kind":"textbox","id":"sh/3ixcja1c","slide":6,"text":"Carritos cubre alta, consulta, cantidades y vaciado","textPreview":"Carritos cubre alta, consulta, cantidades y vaciado","textChars":51,"textLines":1,"bbox":[56,78,1120,86]}
+{"kind":"shape","id":"sh/2hoba5kr","slide":6,"bbox":[56,172,1168,2]}
+{"kind":"shape","id":"sh/hgfuh0j6","slide":6,"bbox":[76,228,600,300]}
+{"kind":"textbox","id":"sh/gfmt8v21","slide":6,"text":"POST   /api/carts\nGET    /api/carts/:cid\nPOST   /api/carts/:cid/products/:pid\nDELETE /api/carts/:cid/products/:pid\nPUT    /api/carts/:cid\nPUT    /api/carts/:cid/products/:pid\nDELETE /api/carts/:cid","textPreview":"POST   /api/carts | GET    /api/carts/:cid | POST   /api/carts/:cid/products/:pid | DELETE /api/carts/:cid/products/:pid | PUT    /api/ca...","textChars":197,"textLines":7,"bbox":[98,248,556,260]}
+{"kind":"textbox","id":"sh/fedcfq1g","slide":6,"text":"- Si el producto ya existe en el carrito, incrementa quantity.","textPreview":"- Si el producto ya existe en el carrito, incrementa quantity.","textChars":62,"textLines":1,"bbox":[730,238,430,56]}
+{"kind":"textbox","id":"sh/ut4b65kv","slide":6,"text":"- La actualizacion total reemplaza el array products.","textPreview":"- La actualizacion total reemplaza el array products.","textChars":53,"textLines":1,"bbox":[730,294,430,56]}
+{"kind":"textbox","id":"sh/tsvud0ja","slide":6,"text":"- La actualizacion parcial modifica solo una cantidad.","textPreview":"- La actualizacion parcial modifica solo una cantidad.","textChars":54,"textLines":1,"bbox":[730,350,430,56]}
+{"kind":"textbox","id":"sh/srmt4v2p","slide":6,"text":"- El vaciado deja products como array vacio.","textPreview":"- El vaciado deja products como array vacio.","textChars":44,"textLines":1,"bbox":[730,406,430,56]}
+{"kind":"textbox","id":"sh/uloz6t87","slide":6,"text":"Ecommerce Backend Final | 6","textPreview":"Ecommerce Backend Final | 6","textChars":27,"textLines":1,"bbox":[1010,668,214,24]}
+{"kind":"notes","id":"nt/oz5t9q","slide":6,"text":""}
+{"kind":"slide","id":"sl/9y3z04","slide":7,"title":"VISTAS","textShapes":7}
+{"kind":"textbox","id":"sh/7epgf6hg","slide":7,"text":"VISTAS","textPreview":"VISTAS","textChars":6,"textLines":1,"bbox":[56,38,600,30]}
+{"kind":"textbox","id":"sh/8zyx8bi1","slide":7,"text":"Las vistas permiten validar el flujo sin depender solo de Postman","textPreview":"Las vistas permiten validar el flujo sin depender solo de Postman","textChars":65,"textLines":1,"bbox":[56,78,1120,86]}
+{"kind":"shape","id":"sh/907yhgz6","slide":7,"bbox":[56,172,1168,2]}
+{"kind":"textbox","id":"sh/y9wf210j","slide":7,"text":"- /products lista productos con limit, page, query y sort.","textPreview":"- /products lista productos con limit, page, query y sort.","textChars":58,"textLines":1,"bbox":[80,230,1080,54]}
+{"kind":"textbox","id":"sh/za5gb6h4","slide":7,"text":"- /products/:pid muestra detalle y permite agregar a un carrito.","textPreview":"- /products/:pid muestra detalle y permite agregar a un carrito.","textChars":64,"textLines":1,"bbox":[80,284,1080,54]}
+{"kind":"textbox","id":"sh/kbex4rip","slide":7,"text":"- /carts/:cid visualiza productos populados y permite cambiar cantidades.","textPreview":"- /carts/:cid visualiza productos populados y permite cambiar cantidades.","textChars":73,"textLines":1,"bbox":[80,338,1080,54]}
+{"kind":"textbox","id":"sh/lcnydwza","slide":7,"text":"- Los assets publicos separan CSS y JavaScript del navegador.","textPreview":"- Los assets publicos separan CSS y JavaScript del navegador.","textChars":61,"textLines":1,"bbox":[80,392,1080,54]}
+{"kind":"textbox","id":"sh/a5wfyh0n","slide":7,"text":"Ecommerce Backend Final | 7","textPreview":"Ecommerce Backend Final | 7","textChars":27,"textLines":1,"bbox":[1010,668,214,24]}
+{"kind":"notes","id":"nt/9y3z04","slide":7,"text":""}
+{"kind":"slide","id":"sl/x49unc","slide":8,"title":"TIEMPO REAL","textShapes":5}
+{"kind":"textbox","id":"sh/x83i90rm","slide":8,"text":"TIEMPO REAL","textPreview":"TIEMPO REAL","textChars":11,"textLines":1,"bbox":[56,38,600,30]}
+{"kind":"textbox","id":"sh/a5szylsb","slide":8,"text":"Socket.IO actualiza la vista cuando cambia el catalogo","textPreview":"Socket.IO actualiza la vista cuando cambia el catalogo","textChars":54,"textLines":1,"bbox":[56,78,1120,86]}
+{"kind":"shape","id":"sh/v6107q9w","slide":8,"bbox":[56,172,1168,2]}
+{"kind":"shape","id":"sh/83ahwba5","slide":8,"bbox":[90,230,690,320]}
+{"kind":"textbox","id":"sh/94ji5grq","slide":8,"text":"createProduct -> emitProductsUpdated()\nupdateProduct -> emitProductsUpdated()\ndeleteProduct -> emitProductsUpdated()\n\nsocket.on(\"productsUpdated\", () => {\n  if (location.pathname === \"/products\") {\n    location.reload();\n  }\n});","textPreview":"createProduct -> emitProductsUpdated() | updateProduct -> emitProductsUpdated() | deleteProduct -> emitProductsUpdated() |  | socket.on(\"...","textChars":228,"textLines":9,"bbox":[112,250,646,280]}
+{"kind":"textbox","id":"sh/m1szulsz","slide":8,"text":"Evidencia sugerida: abrir /products en dos ventanas, modificar un producto desde Postman y mostrar la recarga automatica.","textPreview":"Evidencia sugerida: abrir /products en dos ventanas, modificar un producto desde Postman y mostrar la recarga automatica.","textChars":121,"textLines":1,"bbox":[835,260,320,220]}
+{"kind":"textbox","id":"sh/n2103q9k","slide":8,"text":"Ecommerce Backend Final | 8","textPreview":"Ecommerce Backend Final | 8","textChars":27,"textLines":1,"bbox":[1010,668,214,24]}
+{"kind":"notes","id":"nt/x49unc","slide":8,"text":""}
+{"kind":"slide","id":"sl/lte309","slide":9,"title":"EVIDENCIA","textShapes":7}
+{"kind":"textbox","id":"sh/jqhwbaxs","slide":9,"text":"EVIDENCIA","textPreview":"EVIDENCIA","textChars":9,"textLines":1,"bbox":[56,38,600,30]}
+{"kind":"textbox","id":"sh/4rqxkvyd","slide":9,"text":"La evaluacion se valida con pruebas de API y base de datos","textPreview":"La evaluacion se valida con pruebas de API y base de datos","textChars":58,"textLines":1,"bbox":[56,78,1120,86]}
+{"kind":"shape","id":"sh/5szyd0fy","slide":9,"bbox":[56,172,1168,2]}
+{"kind":"textbox","id":"sh/6d8fm5gj","slide":9,"text":"- Postman/Thunder Client: capturas de cada endpoint principal.","textPreview":"- Postman/Thunder Client: capturas de cada endpoint principal.","textChars":62,"textLines":1,"bbox":[90,230,1040,56]}
+{"kind":"textbox","id":"sh/rehgfax4","slide":9,"text":"- MongoDB Compass: base ecommerce con products y carts.","textPreview":"- MongoDB Compass: base ecommerce con products y carts.","textChars":55,"textLines":1,"bbox":[90,286,1040,56]}
+{"kind":"textbox","id":"sh/sfqxofyp","slide":9,"text":"- Terminal: npm start mostrando http://localhost:8080.","textPreview":"- Terminal: npm start mostrando http://localhost:8080.","textChars":54,"textLines":1,"bbox":[90,342,1040,56]}
+{"kind":"textbox","id":"sh/tgzyhkfa","slide":9,"text":"- Video o GIF: flujo completo producto -> carrito -> vista -> tiempo real.","textPreview":"- Video o GIF: flujo completo producto -> carrito -> vista -> tiempo real.","textChars":74,"textLines":1,"bbox":[90,398,1040,56]}
+{"kind":"textbox","id":"sh/mh4falgf","slide":9,"text":"Ecommerce Backend Final | 9","textPreview":"Ecommerce Backend Final | 9","textChars":27,"textLines":1,"bbox":[1010,668,214,24]}
+{"kind":"notes","id":"nt/lte309","slide":9,"text":""}
+{"kind":"slide","id":"sl/418g0j","slide":10,"title":"CIERRE","textShapes":7}
+{"kind":"textbox","id":"sh/2tgr61sj","slide":10,"text":"CIERRE","textPreview":"CIERRE","textChars":6,"textLines":1,"bbox":[56,38,600,30]}
+{"kind":"textbox","id":"sh/pwrq1gru","slide":10,"text":"El proyecto queda funcional y listo para evolucionar","textPreview":"El proyecto queda funcional y listo para evolucionar","textChars":52,"textLines":1,"bbox":[56,78,1120,86]}
+{"kind":"shape","id":"sh/ovy98ba9","slide":10,"bbox":[56,172,1168,2]}
+{"kind":"textbox","id":"sh/by983q90","slide":10,"text":"- Dificultades: integracion de Mongoose, populate, paginacion y sockets.","textPreview":"- Dificultades: integracion de Mongoose, populate, paginacion y sockets.","textChars":72,"textLines":1,"bbox":[90,230,1040,56]}
+{"kind":"textbox","id":"sh/qx0ralsf","slide":10,"text":"- Soluciones: DAOs, controllers async, middlewares y eventos centralizados.","textPreview":"- Soluciones: DAOs, controllers async, middlewares y eventos centralizados.","textChars":75,"textLines":1,"bbox":[90,286,1040,56]}
+{"kind":"textbox","id":"sh/dkra50r6","slide":10,"text":"- Mejoras futuras: autenticacion, roles, checkout, tests y deploy.","textPreview":"- Mejoras futuras: autenticacion, roles, checkout, tests y deploy.","textChars":66,"textLines":1,"bbox":[90,342,1040,56]}
+{"kind":"textbox","id":"sh/czi9cval","slide":10,"text":"- Repositorio: agregar el link publico de GitHub como respaldo final.","textPreview":"- Repositorio: agregar el link publico de GitHub como respaldo final.","textChars":69,"textLines":1,"bbox":[90,398,1040,56]}
+{"kind":"textbox","id":"sh/r258rm9w","slide":10,"text":"Ecommerce Backend Final | 10","textPreview":"Ecommerce Backend Final | 10","textChars":28,"textLines":1,"bbox":[1010,668,214,24]}
+{"kind":"notes","id":"nt/418g0j","slide":10,"text":""}

@@ -1,0 +1,27 @@
+<section class="toolbar">
+  <div>
+    <h1>Carrito</h1>
+    <p>ID: {{cart._id}}</p>
+  </div>
+  <button class="danger" id="clear-cart" data-cart-id="{{cart._id}}">Vaciar carrito</button>
+</section>
+
+<section class="cart-list">
+  {{#each cart.products}}
+    <article class="cart-item">
+      <div>
+        <h2>{{product.title}}</h2>
+        <p>{{product.description}}</p>
+        <span>{{product.category}}</span>
+      </div>
+      <div class="cart-actions">
+        <strong>${{product.price}}</strong>
+        <input class="quantity-input" type="number" min="1" value="{{quantity}}" data-cart-id="{{../cart._id}}" data-product-id="{{product._id}}">
+        <button class="remove-item" data-cart-id="{{../cart._id}}" data-product-id="{{product._id}}">Eliminar</button>
+      </div>
+    </article>
+  {{else}}
+    <p>El carrito esta vacio.</p>
+  {{/each}}
+</section>
+<script src="/js/cart.js"></script>
